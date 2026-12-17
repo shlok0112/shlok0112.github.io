@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shlok Khandagale | Aspiring Data Analyst</title>
+<meta name="claude:search" content="Portfolio of Shlok Khandagale, an aspiring data analyst in Mumbai. Features four analytics projects (bank loans in Excel, hospital database in MySQL, Superstore sales and F1 racing dashboards in Power BI) and a skills section on advanced Excel, SQL, Power BI, Tableau, Python and statistics. Dashboard-style design with chart icons and an animated results chart.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#F4F6FB;--surface:#FFFFFF;--ink:#0E1A33;--muted:#53607C;--line:#DCE2EE;--c1:#0F9D8F;--c2:#4F46E5;--c3:#E8920F;--c4:#E5484D;--c5:#1F8A4C;--c6:#8B5CF6;--grid:rgba(79,70,229,.08);
+--head:"Sora","Segoe UI",system-ui,sans-serif;--body:"Inter","Segoe UI",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A1020;--surface:#121A30;--ink:#EAF0FF;--muted:#9AA8C7;--line:#243050;--c1:#2DD4BF;--c2:#818CF8;--c3:#FBBF24;--c4:#FB7185;--c5:#4ADE80;--c6:#A78BFA;--grid:rgba(129,140,248,.10);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0A1020;--surface:#121A30;--ink:#EAF0FF;--muted:#9AA8C7;--line:#243050;--c1:#2DD4BF;--c2:#818CF8;--c3:#FBBF24;--c4:#FB7185;--c5:#4ADE80;--c6:#A78BFA;--grid:rgba(129,140,248,.10);color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body)}
+a{color:var(--c2)}
+a:focus-visible{outline:3px solid var(--c3);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:16px;flex-wrap:wrap}
+.logo{font:800 20px var(--head);color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{width:28px;height:28px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:var(--muted);text-decoration:none;font-weight:500;font-size:15px}
+nav ul a:hover{color:var(--ink)}
+.herobg{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:56px 0 64px}
+.role{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:14px;margin-bottom:20px}
+.role i{width:9px;height:9px;border-radius:50%;background:var(--c1)}
+h1{font:800 clamp(38px,6vw,66px)/1.04 var(--head);letter-spacing:-.03em;margin:0 0 20px}
+.lead{font-size:19px;color:var(--muted);max-width:31em;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--c2)}
+.btn.p{background:var(--c2);color:#fff}
+.btn.s{color:var(--c2);background:var(--surface)}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px}
+.chart h2{font:700 18px var(--head);margin:0 0 4px;display:flex;align-items:center;gap:8px}
+.chart h2 svg{width:20px;height:20px;color:var(--c1)}
+.chart small{color:var(--muted);display:block;margin-bottom:20px;font-size:14px}
+.row{margin-bottom:20px}.row:last-child{margin-bottom:0}
+.lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;font-weight:500;margin-bottom:8px}
+.lab b{font:800 22px var(--head)}
+.track{height:14px;background:var(--bg);border-radius:8px;overflow:hidden}
+.bar{height:100%;width:0;border-radius:8px;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.sub{font-size:13.5px;color:var(--muted);margin-top:6px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-bottom:56px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;border-top:4px solid var(--c2)}
+.kpi:nth-child(2){border-top-color:var(--c1)}.kpi:nth-child(3){border-top-color:var(--c3)}.kpi:nth-child(4){border-top-color:var(--c4)}
+.kpi b{font:800 32px/1 var(--head);display:block}
+.kpi span{color:var(--muted);font-size:14px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2.t{font:800 clamp(28px,4vw,40px)/1.1 var(--head);letter-spacing:-.02em;margin:0 0 10px}
+.intro{color:var(--muted);max-width:40em;margin:0 0 32px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about p{margin:0 0 16px;max-width:36em}
+.facts{display:grid;gap:12px;align-content:start}
+.fact{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.fact b{display:block;font:700 18px var(--head)}
+.fact span{color:var(--muted);font-size:15px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.sk{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;border-top:4px solid var(--k)}
+.ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--k) 16%,transparent);color:var(--k);margin-bottom:14px}
+.ico svg{width:26px;height:26px}
+.sk h3{font:700 20px var(--head);margin:0 0 4px}
+.sk .lv{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:32px;margin-bottom:24px;display:grid;grid-template-columns:1fr 1.5fr;gap:32px;border-left:6px solid var(--k)}
+.proj h3{font:800 27px/1.15 var(--head);letter-spacing:-.01em;margin:0 0 10px}
+.tag{display:inline-block;background:color-mix(in srgb,var(--k) 16%,transparent);color:var(--k);font-weight:600;font-size:13px;border-radius:999px;padding:2px 12px;margin-bottom:12px}
+.tools{color:var(--muted);font-size:15px;margin:0 0 18px}
+.res{font:800 42px/1 var(--head);color:var(--k);margin:0 0 4px}
+.resl{color:var(--muted);font-size:14px;margin:0 0 18px}
+.proj ul{margin:0;padding-left:20px}
+.proj li{margin-bottom:10px}
+.pg{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pg span{border:1px dashed var(--k);border-radius:8px;padding:3px 10px;font-size:13.5px;font-weight:500}
+.tl{display:grid;gap:20px;max-width:720px}
+.tl div{border-left:3px solid var(--c1);padding-left:20px}
+.tl b{font:700 19px var(--head);display:block}
+.tl span{color:var(--muted);font-size:15px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.contact a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;text-decoration:none;color:var(--ink)}
+.contact a:hover{border-color:var(--c2)}
+.contact small{display:block;color:var(--muted);font-size:14px}
+.contact b{overflow-wrap:anywhere;font-weight:600}
+footer{padding:32px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:860px){.hero,.about,.proj{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}.hero{padding-top:24px}.proj{padding:24px}}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-xl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16M15 4v16"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6M4 11.5v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+<symbol id="i-bi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h16"/><rect x="7.5" y="11" width="3" height="6" rx=".5"/><rect x="12.5" y="7" width="3" height="10" rx=".5"/><rect x="17.5" y="13" width="2.5" height="4" rx=".5"/></symbol>
+<symbol id="i-sc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V4M4 20h16"/><circle cx="8.5" cy="15" r="1.4"/><circle cx="12" cy="10" r="1.4"/><circle cx="16" cy="13" r="1.4"/><circle cx="18" cy="7" r="1.4"/></symbol>
+<symbol id="i-py" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/></symbol>
+<symbol id="i-st" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 5H6l6 7-6 7h12"/></symbol>
+<symbol id="i-tr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+</svg>
+<div class="herobg"><div class="wrap">
+<nav>
+<a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="14" width="6" height="12" rx="1.5" fill="var(--c1)"/><rect x="11" y="7" width="6" height="19" rx="1.5" fill="var(--c2)"/><rect x="20" y="2" width="6" height="24" rx="1.5" fill="var(--c3)"/></svg>Shlok Khandagale</a>
+<ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#training">Training</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+<header class="hero" id="top">
+<div>
+<span class="role"><i></i>Aspiring Data Analyst</span>
+<h1>I turn messy data into clear decisions.</h1>
+<p class="lead">I’m Shlok, a Computer Science student in Mumbai. I clean data, query it with SQL, and build dashboards in Excel, Power BI and Tableau that people can act on.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn s" href="#contact">Get in touch</a></div>
+</div>
+<div class="chart" aria-label="Results from my projects">
+<h2><svg><use href="#i-tr"/></svg>What my projects delivered</h2>
+<small>Measured results from my analytics projects</small>
+<div class="row"><div class="lab"><span>Faster loan approval analysis</span><b style="color:var(--c1)">40%</b></div><div class="track"><div class="bar" data-w="40" style="background:var(--c1)"></div></div><div class="sub">Bank Loan Analysis, Excel</div></div>
+<div class="row"><div class="lab"><span>Faster data retrieval</span><b style="color:var(--c3)">25%</b></div><div class="track"><div class="bar" data-w="25" style="background:var(--c3)"></div></div><div class="sub">Hospital Management System, MySQL</div></div>
+<div class="row"><div class="lab"><span>Profit growth opportunity found</span><b style="color:var(--c2)">15%</b></div><div class="track"><div class="bar" data-w="15" style="background:var(--c2)"></div></div><div class="sub">Superstore Sales Analysis, Power BI</div></div>
+</div>
+</header>
+<div class="kpis">
+<div class="kpi"><b>4</b><span>analytics projects</span></div>
+<div class="kpi"><b>6</b><span>core data skills</span></div>
+<div class="kpi"><b>2028</b><span>B.Sc. Computer Science, expected</span></div>
+<div class="kpi"><b>3</b><span>BI and analysis tools</span></div>
+</div>
+</div></div>
+
+<div class="wrap">
+<section id="about">
+<h2 class="t">About me</h2>
+<div class="about">
+<div>
+<p>I enjoy the full path from raw data to a decision: cleaning it, asking the right questions, and presenting the answer in a dashboard people can use.</p>
+<p>My projects cover loan approvals, hospital records, retail sales and Formula 1 racing. I’m training in Data Science and Analytics with AI, and I’m looking for an entry-level Data Analyst role where I can work on real business problems.</p>
+</div>
+<div class="facts">
+<div class="fact"><b>B.Sc. Computer Science</b><span>University of Mumbai, 2024 to 2028</span></div>
+<div class="fact"><b>Data Science and Analytics with AI</b><span>Itvedant Education, 2026 to present</span></div>
+<div class="fact"><b>Four dashboards and databases</b><span>Excel, MySQL and Power BI</span></div>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="t">My analytics toolkit</h2>
+<p class="intro">The six skills I use most, each linked to a project where I applied it.</p>
+<div class="skills">
+<div class="sk" style="--k:var(--c5)"><div class="ico"><svg><use href="#i-xl"/></svg></div><h3>Advanced Excel</h3><p class="lv">Bank Loan Analysis</p><ul class="chips"><li>Pivot tables and charts</li><li>XLOOKUP, VLOOKUP</li><li>IF functions</li><li>Data validation</li><li>Conditional formatting</li><li>Dashboards</li></ul></div>
+<div class="sk" style="--k:var(--c2)"><div class="ico"><svg><use href="#i-db"/></svg></div><h3>SQL (MySQL)</h3><p class="lv">Hospital Management System</p><ul class="chips"><li>Joins</li><li>Subqueries</li><li>Window functions</li><li>Views</li><li>Indexing</li><li>DDL, DML, DQL</li></ul></div>
+<div class="sk" style="--k:var(--c3)"><div class="ico"><svg><use href="#i-bi"/></svg></div><h3>Power BI</h3><p class="lv">Superstore Sales and F1 Racing Intelligence</p><ul class="chips"><li>Power Query</li><li>DAX measures</li><li>Data modelling</li><li>Interactive dashboards</li></ul></div>
+<div class="sk" style="--k:var(--c4)"><div class="ico"><svg><use href="#i-sc"/></svg></div><h3>Tableau</h3><p class="lv">Visual analysis and dashboards</p><ul class="chips"><li>Data preparation</li><li>Calculated fields</li><li>Filters</li><li>Charts</li><li>Dashboards</li></ul></div>
+<div class="sk" style="--k:var(--c1)"><div class="ico"><svg><use href="#i-py"/></svg></div><h3>Python data manipulation</h3><p class="lv">Cleaning and analysis</p><ul class="chips"><li>Pandas</li><li>NumPy</li><li>Data cleaning</li><li>Data analysis</li></ul></div>
+<div class="sk" style="--k:var(--c6)"><div class="ico"><svg><use href="#i-st"/></svg></div><h3>Statistics</h3><p class="lv">The maths behind the insights</p><ul class="chips"><li>Descriptive statistics</li><li>Probability</li><li>Correlation</li><li>Hypothesis testing</li><li>Standard deviation</li></ul></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="t">Projects</h2>
+<p class="intro">Each project follows the same path: clean the data, model it, and present what it shows.</p>
+
+<article class="proj" style="--k:var(--c4)">
+<div>
+<span class="tag">Latest project</span>
+<h3>F1 Racing Intelligence</h3>
+<p class="tools">Power BI, DAX, star-schema data model</p>
+<p class="res">4</p><p class="resl">interactive dashboard pages</p>
+<a href="https://github.com/shlok0112/F1-Racing-Analysis">View on GitHub</a>
+</div>
+<div>
+<ul>
+<li>Built a four-page Power BI report covering global overview, driver performance, constructor analytics, and race and circuit analysis.</li>
+<li>Modelled the data as a star schema with dimension tables for drivers, constructors, circuits, races, dates and race status.</li>
+<li>Wrote DAX measures for total points, wins, podiums, driver win rate and average finishing position.</li>
+<li>Added slicers for year, driver, constructor, circuit, country and race status, with bar, line, donut, treemap, scatter and gauge visuals.</li>
+</ul>
+<div class="pg"><span>Global overview</span><span>Driver performance</span><span>Constructor analytics</span><span>Race and circuit</span></div>
+</div>
+</article>
+
+<article class="proj" style="--k:var(--c5)">
+<div>
+<h3>Bank Loan Analysis</h3>
+<p class="tools">Excel, Pivot Tables, Pivot Charts, Data Validation</p>
+<p class="res">40%</p><p class="resl">less time to analyse loan approvals</p>
+<a href="https://github.com/shlok0112/Bank_loan_analysis">View on GitHub</a>
+</div>
+<ul>
+<li>Built an interactive Excel dashboard for stakeholders reviewing loan approvals.</li>
+<li>Analysed trends in approvals, applicant income, loan amounts, credit history and borrower profiles.</li>
+<li>Cleaned and transformed the data with Excel functions, Pivot Tables, Pivot Charts and Data Validation.</li>
+</ul>
+</article>
+
+<article class="proj" style="--k:var(--c2)">
+<div>
+<h3>Hospital Management System</h3>
+<p class="tools">MySQL, Indexing, Joins, Window Functions</p>
+<p class="res">25%</p><p class="resl">faster data retrieval</p>
+<a href="https://github.com/shlok0112/Hospital_Management_analysis">View on GitHub</a>
+</div>
+<ul>
+<li>Designed a normalized relational database for patient, doctor, department and appointment records.</li>
+<li>Optimized queries with indexing to speed up retrieval.</li>
+<li>Wrote SQL using DDL, DML, DQL, joins, aggregate functions, subqueries, views and window functions.</li>
+</ul>
+</article>
+
+<article class="proj" style="--k:var(--c3)">
+<div>
+<h3>Superstore Sales Analysis</h3>
+<p class="tools">Power BI, Power Query, DAX</p>
+<p class="res">15%</p><p class="resl">profit growth opportunity in the top category</p>
+<a href="https://github.com/shlok0112/Global_superstore_Analysis">View on GitHub</a>
+</div>
+<ul>
+<li>Created a Power BI dashboard tracking sales, profit, products, customers, categories and regions.</li>
+<li>Cleaned, transformed and modelled the data in Power Query.</li>
+<li>Wrote DAX measures and calculated columns to surface business trends.</li>
+</ul>
+</article>
+</section>
+
+<section id="training">
+<h2 class="t">Education and training</h2>
+<div class="tl">
+<div><b>Data Science and Analytics with AI</b><span>Itvedant Education Pvt. Ltd., 2026 to expected 2027</span></div>
+<div><b>B.Sc. in Computer Science</b><span>University of Mumbai, 2024 to 2028</span></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="t">Let’s talk</h2>
+<p class="intro">I’m open to entry-level Data Analyst roles. Email is the quickest way to reach me.</p>
+<div class="contact">
+<a href="mailto:shlokk.py@gmail.com"><small>Email</small><b>shlokk.py@gmail.com</b></a>
+<a href="tel:+919769441612"><small>Phone</small><b>+91 97694 41612</b></a>
+<a href="https://www.linkedin.com/in/shlok-khandagale"><small>LinkedIn</small><b>shlok-khandagale</b></a>
+<a href="https://github.com/shlok0112"><small>GitHub</small><b>shlok0112</b></a>
+</div>
+</section>
+</div>
+<footer><div class="wrap">Shlok Sunil Khandagale, Mumbai, India</div></footer>
+<script>
+(function(){
+var bars=document.querySelectorAll('.bar');
+function go(){bars.forEach(function(b){b.style.width=(b.dataset.w*2)+'%';});}
+if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){go();}else{setTimeout(go,250);}
+})();
+</script>
+</body>
+</html>
